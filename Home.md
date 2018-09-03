@@ -2,7 +2,9 @@
 
 # Requirements
 
-* PHP >= 5.6 (Full compatibility with PHP >=7.0 not tested)
+* PHP:
+  * IDMarinas Edition <= 2.6.0 -> require >= PHP 5.6
+  * IDMarinas Edition >= 2.7.0 require PHP >= 7.0
 * Database Mysql/MariaDB (Using Zend\\DB component for connect to DB)
 
 # Configuration
