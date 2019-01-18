@@ -1,85 +1,27 @@
-[TOC]
+[![PayPal - The safer, easier way to pay online!](https://img.shields.io/badge/donate-help_my_project-ffaa29.svg?logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CAYNPHQ8VN92C&source=url)
 
-# Requirements
+Legend of the Green Dragon (LotGD), a text-based RPG browser game, based on Seth Able's Legend of the Red Dragon. Originally developed by Eric Stevens and JT Traub as a remake of and homage to the classic BBS Door game, Legend of the Red Dragon, by Seth Able Robinson.
+You can play it at numerous sites, including http://www.lotgd.net/.
 
-* PHP:
-  * IDMarinas Edition <= 2.6.0 -> require >= PHP 5.6
-  * IDMarinas Edition >= 2.7.0 require PHP >= 7.0
-* Database Mysql/MariaDB (Using Zend\\DB component for connect to DB)
+**IDMarinas Edition** part of the base of **1.1.2 Dragonprime** by Dragonprime Development Team ([Dragonprime](http://dragonprime.net)) and have code of Oliver Brendel ([NB Core](http://nb-core.org)).
 
-# Configuration
+With the premise of updating the core of the game without having to start from scratch and bearing in mind that I wanted to keep some compatibility with the previous version. Start developing version **2.0.0 IDMarinas Edition**. This version is compatible with **99%**, :relaxed:, it is impossible to guarantee **100%** with the **1.1.2 Dragonprime** version, so you can migrate relatively easily to this new stage of the LotGD core.
 
+With each new version is migrating to new technologies more modern and discarding others that have remained old. To make each new version of the game's kernel as painless as possible, portions of the kernel are changed in each new version. So with each new version you will only need to review a part of your modules and correct them.
 
-* Install Composer. I recomend a globaly installation. See: ([Instructions](https://getcomposer.org/doc/00-intro.md))
-* Install NodeJS. ([Download and Install](https://nodejs.org/en/download/))
+A list of modules from **1.1.2 Dragonprime** that are being updated for the different versions of **IDMarinas Edition** is provided.
 
+# More info
+* See [Changelog](https://github.com/idmarinas/lotgd-game/blob/master/CHANGELOG.md) for more information of changes to code.
+* See [Readme](https://github.com/idmarinas/lotgd-game/blob/master/README.md) for additional information.
 
-# Dependencies
-* Of Composer, run command in terminal:
-    * If you install globally: `composer install` them can use `composer update` for update dependencies.
-* Of NPM, run command in terminal:
-    * `npm install` them can use `npm update` for update dependencies.
-
-> You need to run the `composer update` and `npm update` command on a regular basis to keep the application dependencies updated, it is advisable to update the dependencies before executing the application build command.
-
-# Build application
-Before copy files in your server you need build the applitacion.
-> By default application compile Jade theme. If not use de argument `--theme`
-
-## Build for development
-This command prepare all files for use in development mode, this mean that all .js, .css files NOT are minimized.
-```
-#!terminal
-$ gulp
-```
-
-### Compile with other theme
-Compile your own theme, you can use `--theme jade` changing 'jade' for the name of your theme.
-```
-#!terminal
-$ gulp --theme jade
-```
-
-## Build for production
-This command prepare all files for use in production mode, this mean that all .js, .css files ARE minimized.
-```
-#!terminal
-$ gulp --env production
-```
-
-### Compile with other theme
-Compile your own theme, you can use `--theme jade` changing 'jade' for the name of your theme.
-```
-#!terminal
-$ gulp --env production --theme jade
-```
-
-## Compile only the theme
-For compile only the theme and not all you can use the following command:
-```
-#!terminal
-$ gulp theme --theme jade
-```
-> Result are in `dist/themes`
-
-
-# Installation
-When finish all tasks of building of the application, you can copy ALL files in directory `dist` in your server.
-Now only need use your web browser to install the game as before.
-
-
-# Other
-* See CHANGELOG for more information of changes to code ([Changelog](https://bitbucket.org/idmarinas/lotgd-game/src/master/CHANGELOG.md))
-* See README for additional information ([Readme](https://bitbucket.org/idmarinas/lotgd-game/src/master/README.md))
-
-
-# About
-* IDMarinas Edition uses pieces of code of Oliver Brendel ([NB Core](http://nb-core.org))
-* Components used in IDMarinas Edition
+# Disclaimer
+* Core **IDMarinas Edition** uses componentes of other projects like:
     * Components of [Zend Framework](https://zendframework.github.io)
-    * User interface [Semantic UI Framework](http://semantic-ui.com/)
+    * Componentes of [Synfony](https://symfony.com)
+    * User interface [Fomantic UI Framework](https://fomantic-ui.com) fork of [Semantic UI Framework](http://semantic-ui.com/)
     * Templates system [Twig](http://twig.sensiolabs.org)
     * A simple JavaScript popup boxes [SweetAlert2](https://limonte.github.io/sweetalert2/)
     * A simple CronJob manager [Jobby, a PHP cron job manager](https://github.com/jobbyphp/jobby)
-    * Toastr, Javascript library for non-blocking notifications. [toastr](https://codeseven.github.io/toastr/)
-    * Jaxon-PHP, Easily create Ajax applications with PHP. [Jaxon](https://www.jaxon-php.org)
+    * [Toastr](https://codeseven.github.io/toastr/), Javascript library for non-blocking notifications.
+    * [Jaxon-PHP](https://www.jaxon-php.org), Easily create Ajax applications with PHP.
