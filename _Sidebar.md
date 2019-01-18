@@ -1,1 +1,1 @@
-### Home
+### [Home](https://github.com/idmarinas/lotgd-game/wiki)
