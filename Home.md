@@ -1,4 +1,6 @@
 [![PayPal - The safer, easier way to pay online!](https://img.shields.io/badge/donate-help_my_project-ffaa29.svg?logo=paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CAYNPHQ8VN92C&source=url)
+[![Liberapay - Donate](https://img.shields.io/liberapay/gives/IDMarinas.svg)](https://liberapay.com/IDMarinas/donate)
+[![Twitter](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)](https://img.shields.io/twitter/url/http/shields.io.svg?style=social)
 
 Legend of the Green Dragon (LotGD), a text-based RPG browser game, based on Seth Able's Legend of the Red Dragon. Originally developed by Eric Stevens and JT Traub as a remake of and homage to the classic BBS Door game, Legend of the Red Dragon, by Seth Able Robinson.
 You can play it at numerous sites, including http://www.lotgd.net/.
