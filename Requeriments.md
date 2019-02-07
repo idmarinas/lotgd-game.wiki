@@ -1,0 +1,20 @@
+# :warning: Before Build and install
+
+The "IDMarinas Edition" core has prerequisites that must be met before it can be installed:
+
+-   PHP version and compatibility with IDMarinas Edition core:
+    -   PHP version _**>= 5.6.\***_
+        -   IDMarinas Edition _2.6.\*_ and lower
+    -   PHP version _**>= 7.0.\***_
+        -   IDMarinas Edition _2.7.\*_ to _3.0.\*_
+    -   PHP version _**>= 7.1.\***_
+        -   IDMarinas Edition _4.0.\*_ and up
+-   Data base:
+    -   MySQL/MariaDB
+    -   IDMarinas use Doctrine and zend-db component and ORM for acces to data base.
+-   Composer:
+    -   IDMarinas Edition use composer to install PHP dependencies. I recomend a globaly installation.
+    -   See for [Instructions](https://getcomposer.org/doc/00-intro.md) of install Composer.
+-   NodeJS:
+    -   IDMarinas Edition use NPM to install some dependencies that help to build de application.
+    -   See for [Download and Install](https://nodejs.org/en/download/)
