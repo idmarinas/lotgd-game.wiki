@@ -1,4 +1,4 @@
-# :warning: Before Build and install
+### :warning: Before Build and install
 
 The "IDMarinas Edition" core has prerequisites that must be met before it can be installed:
 
@@ -18,3 +18,4 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
 -   NodeJS:
     -   IDMarinas Edition use NPM to install some dependencies that help to build de application.
     -   See for [Download and Install](https://nodejs.org/en/download/)
+-   See `composer.json` for see more requeriments.
