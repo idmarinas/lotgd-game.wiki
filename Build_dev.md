@@ -10,7 +10,7 @@ This builds LoTGD in the following way:
 - No cleaning of unnecessary files
 - No optimization of resources
 
-Ejecuta el siguiente comando para realizar la contrucción de la versión de desarrollo.
+Execute the following command to build the development version.
 ```
 gulp
 ```

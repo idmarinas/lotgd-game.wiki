@@ -11,7 +11,7 @@ Esto construye LoTGD de la siguiente manera:
 -   Se realiza una limpieza de archivos innecesarios
 -   Se realiza una optimización de recursos
 
-Ejecuta el siguiente comando para realizar la contrucción de la versión de producción.
+Execute the following command to carry out the build of the production version.
 ```
 gulp --env production
 ```
