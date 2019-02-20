@@ -18,4 +18,7 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
 -   NodeJS:
     -   IDMarinas Edition use NPM to install some dependencies that help to build de application.
     -   See for [Download and Install](https://nodejs.org/en/download/)
+-   Gulp:
+    -   IDMarinas Edition uses Gulp to perform the build tasks, it is recommended to install the CLI to access the commands in a more comfortable way.
+    -   `npm install gulp-cli -g`
 -   See `composer.json` for see more requeriments.
