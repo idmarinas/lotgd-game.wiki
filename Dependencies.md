@@ -15,6 +15,6 @@ composer install
 ```
 npm install
 ```
-> This command will install all NPM dependencies that are used for building LoTGD and in JavaScript.
+> This command will install all NPM dependencies that are used for build LoTGD and in JavaScript.
 
 With all this all the LoTGD dependencies are already installed.
