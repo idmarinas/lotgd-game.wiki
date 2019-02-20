@@ -5,8 +5,10 @@
 #### [Clone/Download repository](https://github.com/idmarinas/lotgd-game/wiki/Clone)
 #### [Install dependencies](https://github.com/idmarinas/lotgd-game/wiki/Dependencies)
 
-## Game Development
-
 ## Game Build
+### [For development](https://github.com/idmarinas/lotgd-game/wiki/Build_dev)
+### [For production](https://github.com/idmarinas/lotgd-game/wiki/Build_prod)
+
+## Game Development
 
 ## [Game Administration]
