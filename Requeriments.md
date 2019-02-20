@@ -11,7 +11,7 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
         -   IDMarinas Edition _4.0.\*_ and up
 -   Data base:
     -   MySQL/MariaDB
-    -   IDMarinas use Doctrine and zend-db component and ORM for acces to data base.
+    -   IDMarinas use Doctrine and zend-db component and ORM for access to data base.
 -   Composer:
     -   IDMarinas Edition use composer to install PHP dependencies. I recomend a globaly installation.
     -   See for [Instructions](https://getcomposer.org/doc/00-intro.md) of install Composer.
