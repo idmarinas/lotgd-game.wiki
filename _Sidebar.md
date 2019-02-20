@@ -8,6 +8,7 @@
 ## Game Build
 #### [For development](https://github.com/idmarinas/lotgd-game/wiki/Build_dev)
 #### [For production](https://github.com/idmarinas/lotgd-game/wiki/Build_prod)
+#### [Build tips](https://github.com/idmarinas/lotgd-game/wiki/Build_tips)
 
 ## Game Development
 
