@@ -27,3 +27,4 @@ A list of modules from **1.1.2 Dragonprime** that are being updated for the diff
     * A simple CronJob manager [Jobby, a PHP cron job manager](https://github.com/jobbyphp/jobby)
     * [Toastr](https://codeseven.github.io/toastr/), Javascript library for non-blocking notifications.
     * [Jaxon-PHP](https://www.jaxon-php.org), Easily create Ajax applications with PHP.
+    * [BanBuilder](https://github.com/snipe/banbuilder), PHP package for profanity filtering. The PHP script uses regex to intelligently look for "leetspeak"-style numeric or symbol replacements.
