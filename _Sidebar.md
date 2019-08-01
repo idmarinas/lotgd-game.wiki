@@ -11,5 +11,9 @@
 #### [Build tips](https://github.com/idmarinas/lotgd-game/wiki/Build_tips)
 
 ## Game Development
+#### [Translation system](https://github.com/idmarinas/lotgd-game/wiki/Translation)
 
-## [Game Administration]
+## Game Administration
+
+## Advices/Answers
+#### [Migrate for other version of LoTGD](https://github.com/idmarinas/lotgd-game/wiki/Migrate)
