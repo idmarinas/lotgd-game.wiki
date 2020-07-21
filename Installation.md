@@ -1,12 +1,12 @@
 # Install PRODUCTION version
 
--   Descomprime y sube a tu servidor todos los archivos.
--   Inicia la instalación del juego accediendo a la URL: `https://your.site/install.php`
--   Sigue todos los pasos que se muestra en pantalla.
--   Errores conocidos:
-    -   Al acceder a tu instalación se registra un error de que no se encuentra una clase (o varias). Por ejemplo `Lotgd\Local\Entity\ModInventory`
-        -   Principalmente son errores de que no se encuentran clases de módulos.
-        -   Solución:
-            -   Borra la carpeta `vendor/`
-            -   Ejecuta `composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-plugins --no-scripts` en la carpeta de instalacción del juego en tu servidor, esto
-        -   Esto deberia solucionar el problema.
+-   Decompress and upload all files to your server.
+-   Start the installation of the game by accessing the URL: `https://your.site/install.php`
+-   Follow all the steps shown on the screen.
+-   Known errors:
+    -   When accessing your installation, an error is registered that a class (or classes) cannot be found. For example 'Lotgd\\Local\\Entity\\ModInventory'.
+        -   These are mainly errors of not finding module classes.
+        -   Solution:
+            -   Delete the 'vendor/' folder
+            -   Run `composer install --no-dev --preferer-dist --no-interaction --optimize-autoloader --no-plugins --no-scripts` in the game installation folder on your server, this
+        -   This should solve the problem.
