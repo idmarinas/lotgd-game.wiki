@@ -8,7 +8,17 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
     -   PHP version _**>= 7.0.\***_
         -   IDMarinas Edition _2.7.\*_ to _3.0.\*_
     -   PHP version _**>= 7.1.\***_
-        -   IDMarinas Edition _4.0.\*_ and up
+        -   IDMarinas Edition _4.0.\*_ to _4.1.\*_
+    -   PHP version _**>= 7.2.\***_
+        -   IDMarinas Edition _4.2.\*_ and up
+-   PHP Extensions
+    -   bcmath
+    -   curl
+    -   exif
+    -   intl
+    -   mbstring
+    -   pdo_mysql
+    -   session
 -   Data base:
     -   MySQL/MariaDB
     -   IDMarinas use Doctrine and zend-db component and ORM for access to data base.
