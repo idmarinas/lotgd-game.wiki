@@ -2,8 +2,8 @@
 
 ## Game Installation
 #### [Requeriments for install](https://github.com/idmarinas/lotgd-game/wiki/Requeriments)
-#### [Clone/Download repository](https://github.com/idmarinas/lotgd-game/wiki/Clone)
-#### [Install dependencies](https://github.com/idmarinas/lotgd-game/wiki/Dependencies)
+#### [Download](https://github.com/idmarinas/lotgd-game/wiki/Download)
+#### [Installattion](https://github.com/idmarinas/lotgd-game/wiki/Installation)
 
 ## Game Build
 #### [For development](https://github.com/idmarinas/lotgd-game/wiki/Build_dev)
@@ -12,8 +12,10 @@
 
 ## Game Development
 #### [Translation system](https://github.com/idmarinas/lotgd-game/wiki/Translation)
+#### [Template system](https://github.com/idmarinas/lotgd-game/wiki/Template)
 
 ## Game Administration
+#### [Character backup system](https://github.com/idmarinas/lotgd-game/wiki/Backup)
 
 ## Advices/Answers
 #### [Migrate for other version of LoTGD](https://github.com/idmarinas/lotgd-game/wiki/Migrate)
