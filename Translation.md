@@ -57,3 +57,151 @@ In folder `data/translation` go all the translation files for the different lang
     >          ],
     >          'key.key7.00' => 'value7',
     >          'key.key7.01' => 'value8',
+
+# Translation Entities - _New in 4.2.0_
+
+The LoTGD uses a personal translation method, this method requires the creation of a new entity *Translation where all the translations for that entity are stored.
+
+> Example of how to translate certain fields of an entity (I'm going to use as an example the entity Creatures)
+```php
+//-- src/core/Entity/Creatures.php
+
+namespace Lotgd\Core\Entity;
+
+use Doctrine\Common\Collections\ArrayCollection;
+use Doctrine\ORM\Mapping as ORM;
+use Gedmo\Mapping\Annotation as Gedmo;
+use Gedmo\Translatable\Translatable;
+
+/**
+ * @ORM\Entity
+ * @Gedmo\TranslationEntity(class="Lotgd\Core\Entity\CreaturesTranslation")
+ */
+class Creatures implements Translatable
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(name="creatureid", type="integer", nullable=false, options={"unsigned": true})
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    private $creatureid;
+
+    /**
+     * @var string
+     *
+     * Add this annotation to mark a field as translatable
+     * @Gedmo\Translatable
+     *
+     * Other annotation
+     * @ORM\Column(name="creaturename", type="string", length=50, nullable=true)
+     */
+    private $creaturename;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(name="creatureimage", type="string", length=250, nullable=false)
+     */
+    private $creatureimage = '';
+
+    //-- Omitted some properties
+
+    /**
+     * @ORM\OneToMany(targetEntity="CreaturesTranslation", mappedBy="object", cascade={"all"})
+     */
+    private $translations;
+
+    public function __construct()
+    {
+        $this->translations = new ArrayCollection();
+    }
+
+    public function __toString()
+    {
+        return (string) $this->getCreatureid();
+    }
+
+    public function getTranslations()
+    {
+        return $this->translations;
+    }
+
+    public function addTranslation(CreaturesTranslation $t)
+    {
+        if (! $this->translations->contains($t))
+        {
+            $t->setObject($this);
+            $this->translations->add($t);
+        }
+    }
+
+    //-- All other methods
+}
+```
+> Translation entity for Creatures
+```php
+//-- src/core/Entity/CreaturesTranslation
+
+namespace Lotgd\Core\Entity;
+
+use Doctrine\ORM\Mapping as ORM;
+use Gedmo\Translatable\Entity\MappedSuperclass\AbstractPersonalTranslation;
+
+/**
+ * Creatures translations.
+ *
+ * @ORM\Table(
+ *     uniqueConstraints={
+ *         @ORM\UniqueConstraint(name="lookup_unique_idx", columns={"locale", "object_id", "field"})
+ *     }
+ * )
+ * @ORM\Entity
+ */
+class CreaturesTranslation extends AbstractPersonalTranslation
+{
+    /**
+     * @var int
+     *
+     * @ORM\Column(type="integer", options={"unsigned": true})
+     * @ORM\Id
+     * @ORM\GeneratedValue(strategy="IDENTITY")
+     */
+    protected $id;
+
+    /**
+     * @ORM\ManyToOne(targetEntity="Creatures", inversedBy="translations", cascade={"all"})
+     * @ORM\JoinColumn(name="object_id", referencedColumnName="creatureid", onDelete="CASCADE")
+     */
+    protected $object;
+
+    /**
+     * @var string
+     *
+     * @ORM\Column(type="text", nullable=true,  options={"collation": "utf8mb4_unicode_ci"})
+     */
+    protected $content;
+
+    /**
+     * Convenient constructor.
+     *
+     * @param string $locale
+     * @param string $field
+     * @param string $value
+     */
+    public function __construct($locale, $field, $value)
+    {
+        $this->setLocale($locale);
+        $this->setField($field);
+        $this->setContent($value);
+    }
+
+    public function __toString()
+    {
+        return (string) $this->getContent();
+    }
+}
+```
+
+Full documentation in: https://github.com/Atlantic18/DoctrineExtensions/blob/v2.4.x/doc/translatable.md
