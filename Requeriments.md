@@ -32,3 +32,5 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
     -   IDMarinas Edition uses Gulp to perform the build tasks, it is recommended to install the CLI to access the commands in a more comfortable way.
     -   `npm install gulp-cli -g`
 -   See `composer.json` for see more requeriments.
+
+-   Download file [Lotgd Check Requeriments](https://github.com/idmarinas/lotgd-game/blob/master/lotgd-check-requeriments-4.2.php) to check your server
