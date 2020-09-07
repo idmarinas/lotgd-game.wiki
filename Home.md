@@ -19,12 +19,13 @@ A list of modules from **1.1.2 Dragonprime** that are being updated for the diff
 
 # Disclaimer
 * Core **IDMarinas Edition** uses componentes of other projects like:
-    * Components of [Zend Framework](https://zendframework.github.io)
+    * Components of [Laminas Framework](https://docs.laminas.dev) formerly known as Zend Framework
     * Componentes of [Synfony](https://symfony.com)
     * User interface [Fomantic UI Framework](https://fomantic-ui.com) fork of [Semantic UI Framework](http://semantic-ui.com/)
     * Templates system [Twig](http://twig.sensiolabs.org)
     * A simple JavaScript popup boxes [SweetAlert2](https://limonte.github.io/sweetalert2/)
     * A simple CronJob manager [Jobby, a PHP cron job manager](https://github.com/jobbyphp/jobby)
+    * [jQuery](https://jquery.com), Fast, small, and feature-rich JavaScript library.
     * [Toastr](https://codeseven.github.io/toastr/), Javascript library for non-blocking notifications.
     * [Jaxon-PHP](https://www.jaxon-php.org), Easily create Ajax applications with PHP.
     * [BanBuilder](https://github.com/snipe/banbuilder), PHP package for profanity filtering. The PHP script uses regex to intelligently look for "leetspeak"-style numeric or symbol replacements.
