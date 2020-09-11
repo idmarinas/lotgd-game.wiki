@@ -1,7 +1,7 @@
 # Install PRODUCTION version
 
 -   Decompress and upload all files to your server.
--   Start the installation of the game by accessing the URL: `https://your.site/install.php`
+-   Start the installation of the game by accessing the URL: `https://your.site/installer.php`
 -   Follow all the steps shown on the screen.
 -   Known errors:
     -   When accessing your installation, an error is registered that a class (or classes) cannot be found. For example 'Lotgd\\Local\\Entity\\ModInventory'.
