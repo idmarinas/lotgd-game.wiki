@@ -43,18 +43,12 @@ In folder `data/translation` go all the translation files for the different lang
     >
     >     Becomes:
     >          'key.key2.key3' => 'value',
-    >          'key.key4' => [
-    >             0 => 'value1',
-    >             1 => 'value2'
-    >          ],
-    >          'key.key5' => [
-    >             0 => 'value3',
-    >             1 => 'value4'
-    >          ],
-    >          'key.key6' => [
-    >             0 => 'value5',
-    >             1 => 'value6'
-    >          ],
+    >          'key.key4.0' => 'value1',
+    >          'key.key4.1' => 'value2,
+    >          'key.key5.0' => 'value3,
+    >          'key.key5.1' => 'value4,
+    >          'key.key6.0' => 'value5',
+    >          'key.key6.1' => 'value5',
     >          'key.key7.00' => 'value7',
     >          'key.key7.01' => 'value8',
 
