@@ -1,10 +1,10 @@
 ## [Home](https://github.com/idmarinas/lotgd-game/wiki)
 
-### New versions: 4.4.0 and newer
+#### New versions: 4.4.0 and newer
 ## Skeleton
 #### [Game Skeleton](https://github.com/idmarinas/lotgd-game/wiki/Skeleton)
 
-### Older versions: 4.3.0 and earlier
+#### Older versions: 4.3.0 and earlier
 ## Game Installation
 #### [Requeriments for install](https://github.com/idmarinas/lotgd-game/wiki/Requeriments)
 #### [Download](https://github.com/idmarinas/lotgd-game/wiki/Download)
