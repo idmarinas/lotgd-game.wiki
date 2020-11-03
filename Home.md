@@ -16,6 +16,7 @@ A list of modules from **1.1.2 Dragonprime** that are being updated for the diff
 # More info
 * See [Changelog](https://github.com/idmarinas/lotgd-game/blob/master/CHANGELOG.md) for more information of changes to code.
 * See [Readme](https://github.com/idmarinas/lotgd-game/blob/master/README.md) for additional information.
+* See [Documentation](https://idmarinas.github.io/lotgd-game/)
 
 # Disclaimer
 * Core **IDMarinas Edition** uses componentes of other projects like:
