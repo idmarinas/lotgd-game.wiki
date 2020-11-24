@@ -11,6 +11,8 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
         -   IDMarinas Edition _4.0.\*_ to _4.1.\*_
     -   PHP version _**>= 7.2.\***_
         -   IDMarinas Edition _4.2.\*_ and up
+    -   PHP version _**>= 7.3.\***_
+        -   IDMarinas Edition _4.6.\*_ and up
 -   PHP Extensions
     -   bcmath
     -   curl
