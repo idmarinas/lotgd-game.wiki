@@ -35,4 +35,4 @@ The "IDMarinas Edition" core has prerequisites that must be met before it can be
     -   `npm install gulp-cli -g`
 -   See `composer.json` for see more requeriments.
 
--   Download file [Lotgd Check Requeriments](https://github.com/idmarinas/lotgd-game/blob/master/lotgd-check-requeriments-4.2.php) to check your server
+-   Download file [Lotgd Check Requeriments](https://github.com/idmarinas/lotgd-game/blob/master/lotgd-check-requeriments.php) to check your server
