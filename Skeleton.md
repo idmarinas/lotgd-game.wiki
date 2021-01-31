@@ -49,11 +49,10 @@ See [Readme of local Skeleton](https://github.com/idmarinas/lotgd-skeleton/blob/
 1.   Upload files of `dist/prod/` folder to your server.
 2.   Run command `composer install` 
 3.   Run command `composer dump-env prod`
-    -   This create a file `.env.local.php`
-    -   Change permits of this file to only read.
-4.   Run command in your server `php bin/console lotgd:install`
-    -   This proceeds with a clean install or upgrade.
-    -   Answer questions and wait to finish.
+4.   Change permits of this file  `.env.local.php` to only read.
+5.   Run command in your server `php bin/console lotgd:install`
+6.   Installer ask you type of installation (detect version installed in server)
+7.   Answer questions and wait to finish.
 
 ## Tips
 -   **Composer and Package**
