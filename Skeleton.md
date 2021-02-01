@@ -46,13 +46,23 @@ See [Readme of local Skeleton](https://github.com/idmarinas/lotgd-skeleton/blob/
 
 ### Install in PRODUCTION server
 
-1.   Upload files of `dist/prod/` folder to your server.
-2.   Run command `composer install` 
-3.   Run command `composer dump-env prod`
-4.   Change permits of this file  `.env.local.php` to only read.
-5.   Run command in your server `php bin/console lotgd:install`
-6.   Installer ask you type of installation (detect version installed in server)
-7.   Answer questions and wait to finish.
+1.  Upload files of `dist/prod/` folder to your server.
+2.  If is a upgrade installation:
+    -   Remove file `.env.local.php` because instalation generate other time, for updated.
+3.  Run command `composer lotgd:prod:install`
+    >   This run commands  
+        -  `composer install --no-dev --no-interaction --no-plugins --no-scripts`  
+        -  `composer dump-env prod`  
+        -  `php bin/console cache:clear`  
+3.  Change permits of this file  `.env.local.php` to only read.
+    >   This file store sensitive data.  
+4.  Run command in your server `php bin/console lotgd:install`
+    >   This is the installer of LoTGD Game  
+        -  Installer detect version installed in server.  
+        -  Confirm if is correct or select version installed from list.  
+        -  Note: version **5.0.0** only can upgrade from **4.12.0** version  
+5.  Wait for the process to finish.
+6.  Enter in your server url. http://www.your.server
 
 ## Tips
 -   **Composer and Package**
