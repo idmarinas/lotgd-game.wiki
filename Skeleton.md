@@ -59,7 +59,7 @@ See [Readme of local Skeleton](https://github.com/idmarinas/lotgd-skeleton/blob/
 4.  :warning: This step is only if you are upgranding from version 4.12.0 IDMarinas Edition.
     -   Run command `doctrine:migrations:version doctrine:migrations:sync-metadata-storage`
     -   Run command `doctrine:migrations:version --add DoctrineMigrations\Version20210201163318`
-        >   Mark this migration as installed, and avoid executed this migration (Is for clean install) in any migrations
+        >   Mark this migration as installed, and avoid problems in future versions.
 5.  Run command in your server `php bin/console lotgd:install`
     >   This is the installer of LoTGD Game  
         -  Installer detect version installed in server.  
