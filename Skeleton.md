@@ -56,10 +56,11 @@ See [Readme of local Skeleton](https://github.com/idmarinas/lotgd-skeleton/blob/
         -  `php bin/console cache:clear`  
 3.  Change permits of this file  `.env.local.php` to only read.
     >   This file store sensitive data.  
-4.  :warning: This step is only if you are upgranding from version 4.12.0 IDMarinas Edition.
+4.  :warning: This step is ONLY if you are UPGRANDING from version 4.12.0 IDMarinas Edition.
+    >   Not run this commands in a Clean install.
     -   Run command `doctrine:migrations:version doctrine:migrations:sync-metadata-storage`
     -   Run command `doctrine:migrations:version --add DoctrineMigrations\Version20210201163318`
-        >   Mark this migration as installed, and avoid problems in future versions.
+        -   Mark this migration as installed, and avoid problems in future versions.
 5.  Run command in your server `php bin/console lotgd:install`
     >   This is the installer of LoTGD Game  
         -  Installer detect version installed in server.  
