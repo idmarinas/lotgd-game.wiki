@@ -4,7 +4,7 @@
 ## Game
 #### [Skeleton](https://github.com/idmarinas/lotgd-game/wiki/Skeleton)
 
-#### New versions: 4.4.0 to 4.12.0
+#### Older versions: 4.4.0 to 4.12.0
 ## Game
 #### [Skeleton](https://github.com/idmarinas/lotgd-game/wiki/Skeleton-4)
 #### [Other](https://github.com/idmarinas/lotgd-game/wiki/Other)
@@ -22,10 +22,6 @@
 
 ## Game Development
 #### [Translation system](https://github.com/idmarinas/lotgd-game/wiki/Translation)
-<!-- #### [Template system](https://github.com/idmarinas/lotgd-game/wiki/Template) -->
-<!--
-## Game Administration
-#### [Character backup system](https://github.com/idmarinas/lotgd-game/wiki/Backup) -->
 
 ## Advices/Answers
 #### [Migrate for other version of LoTGD](https://github.com/idmarinas/lotgd-game/wiki/Migrate)
