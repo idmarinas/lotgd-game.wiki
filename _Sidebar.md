@@ -1,6 +1,10 @@
 ## [Home](https://github.com/idmarinas/lotgd-game/wiki)
 
-#### New versions: 5.0.* and newer
+#### New versions: 5.2.* and newer
+## Game
+#### [Skeleton](https://github.com/idmarinas/lotgd-game/wiki/Skeleton-5.2)
+
+#### New versions: 5.0.* to 5.1.*
 ## Game
 #### [Skeleton](https://github.com/idmarinas/lotgd-game/wiki/Skeleton-5)
 
