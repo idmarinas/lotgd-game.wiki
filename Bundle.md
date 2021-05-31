@@ -7,9 +7,10 @@ Here are some tips to migrate your old modules to the new Bundle system.
 
 ### Modules that **_CAN'T_** be migrated to a Bundle
 
-- Modules that do not make use of `module_addeventhook` i.e. the special events system of the game.
+-   Modules that do not make use of `module_addeventhook` i.e. the special events system of the game.
     - For example, special events in the forest, the village...
-- Modules that make use of the `prefs` or `prefs-*` (like `prefs-drinks`, `prefs-mounts`...) configuration for now there is no option to transfer this data.
+-   Modules that make use of the `prefs` or `prefs-*` (like `prefs-drinks`, `prefs-mounts`...) configuration for now there is no option to transfer this data.
+-   Modules that use `runmodule.php?module=*` for now LoTGD Core not use Symfony Router and not have alternative.
 
 ### Modules which **_CAN_** be migrated to a Bundle
 
