@@ -1,4 +1,4 @@
-# :star2: Game Skeleton version 5.0.0 and up
+# :star2: Game Skeleton version 5.0.* to 5.1.*
 
 With version _4.4.0_ a skeleton is included to start creating your game customization. It is not necessary to modify any file of the core of the game and it comes with the necessary commands to be able to make your customization.
 
