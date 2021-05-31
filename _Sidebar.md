@@ -28,4 +28,5 @@
 #### [Translation system](https://github.com/idmarinas/lotgd-game/wiki/Translation)
 
 ## Advices/Answers
+#### [Migrate Old Modules to Bundle system](https://github.com/idmarinas/lotgd-game/wiki/Bundle)
 #### [Migrate for other version of LoTGD](https://github.com/idmarinas/lotgd-game/wiki/Migrate)
