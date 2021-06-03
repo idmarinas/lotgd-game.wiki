@@ -10,3 +10,6 @@ The answer is yes, but with nuances, that is:
     -   It's up to you.
 -   Could I migrate from a different version to DragonPrime?
     -   Maybe so, maybe not.
+-   IDMarinas edition 2.0.0 to 3.0.0 are based in Zend Framework Components (Laminas components).
+-   From version 4.0.0 to 4.12.0 IDMarinas Edition is migrating to Symfony Components 
+-   Since version 5.0.0 IDMarinas Edition use Symfony components and are preparing for be a Symfony App Bundle.
