@@ -7,10 +7,10 @@ Here are some tips to migrate your old modules to the new Bundle system.
 
 ### Modules that **_CAN'T_** be migrated to a Bundle
 
--   Modules that do not make use of `module_addeventhook` i.e. the special events system of the game.
+-   Modules that use `module_addeventhook` i.e. the special events system of the game.
     - For example, special events in the forest, the village...
 -   Modules that make use of the `prefs` or `prefs-*` (like `prefs-drinks`, `prefs-mounts`...) configuration for now there is no option to transfer this data.
--   Modules that use `runmodule.php?module=*` for now LoTGD Core not use Symfony Router and not have alternative.
+-   Modules that use `module_run` need show content with `runmodule.php?module=*` for now LoTGD Core not use Symfony Router and not have alternative.
 
 ### Modules which **_CAN_** be migrated to a Bundle
 
@@ -18,7 +18,12 @@ Here are some tips to migrate your old modules to the new Bundle system.
 
 ## Migration tips
 
-- If the module uses `settings` for its configuration. You should use the configuration of a Symfony Bundle.
+-   If the module uses `settings` for its configuration. You should use the configuration of a Symfony Bundle.
+-   For user prefs `prefs` I'm preparing a Bundle Settings that allow set a settings for bundle and/or user
+    -   These settings are intended to save certain settings for the user or the bundle itself that will change during runtime.
+    -   In case you do not need the settings to change at runtime it is better to use the Symfony Bundle configuration system.
 
 
-> Soon we will migrate a Module to a Bundle to have an example. 
+> Example of modules migrated to a Bundle system.
+-   [LoTGD Bunde Fund Drive](https://github.com/lotgd-core/bundle-fund-drive)
+-   [LoTGD Bunde Fund Drive Rewards](https://github.com/lotgd-core/bundle-fund-drive-rewards)
