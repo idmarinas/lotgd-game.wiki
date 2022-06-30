@@ -21,7 +21,7 @@ A list of modules from **1.1.2 Dragonprime** that are being updated for the diff
 # Disclaimer
 * Core **IDMarinas Edition** uses componentes of other projects like:
     * Components of [Laminas Framework](https://docs.laminas.dev) formerly known as Zend Framework
-    * Componentes of [Synfony](https://symfony.com)
+    * Componentes of [Symfony](https://symfony.com)
     * User interface [Tailwind CSS](https://tailwindcss.com)
     * Templates system [Twig](http://twig.sensiolabs.org)
     * A simple JavaScript popup boxes [SweetAlert2](https://limonte.github.io/sweetalert2/)
